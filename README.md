@@ -4,3 +4,4 @@ Catatan aktivitas engineering harian: jawaban komunitas, catatan teknis, dan pek
 
 ## Entri
 - [2027-01-01](entries/2027-01-01.md)
+- [2027-01-02](entries/2027-01-02.md)
